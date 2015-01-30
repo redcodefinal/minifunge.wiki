@@ -26,6 +26,7 @@ Here's a list of commands!
 * **"string"** Push every character after beginning of " to stack until another " is encounters
 * **[number]** Push the number as an integer in between the [ and ] to the stack
 * **;** Pushes 0 if there is still input to be gathered, pushes 1 if there is no more input
+* **?** Pushes 0 if there are items on the stack, 1 if there are no items on the stack
 * **#** Jumps over the next command
 
 NOTE: "gnirts" would push g first, then n, and so on. [123] would push 123 to the stack. Both behaviours can be changed by changing the direction.
