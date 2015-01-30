@@ -9,6 +9,6 @@ Here's a list of commands!
 * **v** Change instruction direction down
 * **+** Pop a and b from stack, push a+b
 * **-** Pop a and b from stack, push a+b
-* ***** Pop a and b from stack, push a+b
-* **+** Pop a and b from stack, push a+b
-* **+** Pop a and b from stack, push a+b
+* **\*** Pop a and b from stack, push a+b
+* **\\** Pop a and b from stack, push a+b
+* **%** Pop a and b from stack, push a+b
